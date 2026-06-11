@@ -1,0 +1,618 @@
+/* ------------------------------
+   GLOBAL STYLES
+------------------------------ */
+* {
+  box-sizing: border-box;
+}
+/* Make the page stretch full height */
+html, body {
+  height: 100%;
+  margin: 0;
+}
+section {
+  margin-top: 35px;
+}
+/* Use flex layout so footer stays at bottom */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh; /* ⭐ REAL viewport height */
+}
+
+/* Let main content grow */
+main {
+  flex: 1;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #fafafa;
+  color: #222;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ------------------------------
+   HEADER
+------------------------------ */
+  /* ------------------------------
+   HEADER — BASE STYLES
+------------------------------ */
+.site-header {
+  background: #222;
+  color: #fff;
+  padding: 15px 0;
+  position: relative;
+  z-index: 1000;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 2.5rem;
+}
+
+/* Desktop/Tablet default nav */
+.site-nav {
+  display: block;
+  font-size: 2rem;
+}
+
+.site-nav ul {
+  display: flex;
+  width: 100%;
+  gap: 20px;
+  list-style: none;
+}
+
+
+.site-nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.site-nav a.active {
+  text-decoration: underline;
+}
+
+
+
+.home:hover{
+  background-color: #00ffff;
+}
+
+.about:hover{
+  background-color: #00ffff;
+}
+
+.timeline:hover{
+  background-color: #00ffff;
+}
+
+.legacy:hover{
+  background-color: #00ffff;
+}
+
+
+
+
+
+/* Hide hamburger by default */
+.nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 30px;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* ------------------------------
+   MOBILE — 480px AND BELOW
+------------------------------ */
+ @media (max-width: 480px) {
+
+  Hamburger visible */
+   .nav-toggle {
+    display: block;
+  } 
+
+  /* Hide nav by default */
+  .site-nav {
+    display: none;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 100%;
+    background: #fff;
+    padding: 20px 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+
+  /* Show nav when JS adds .active */
+ .site-nav.active {
+    display: block;
+  } 
+
+  /* Mobile stacked links */
+   .site-nav ul {
+    display: block;
+    text-align: center;
+    padding: 0;
+    margin: 0;
+  }
+
+  .site-nav ul li {
+    margin: 15px 0;
+  } 
+
+  .site-nav a {
+    color: #000;
+    font-size: 1.2rem;
+  } 
+
+}
+
+/* ------------------------------
+   TABLET — 481px TO 768px
+------------------------------ */
+@media (min-width: 481px)and(max-width: 768px) {
+
+  /* Always show nav */
+  .site-nav {
+    display: flex;
+    background: none;
+    padding: 0;
+    box-shadow: none;
+  }
+
+  /* Horizontal layout */
+   .site-nav ul {
+    display: none;
+    gap: 20px;
+  }
+  /* Hide hamburger */
+  .nav-toggle {
+     display:flex; 
+  }  
+
+}
+
+/* ------------------------------
+   HERO SECTION
+------------------------------ */
+.hero {
+  padding: 50px 0;
+  text-align: center;
+}
+
+.hero-image {
+  max-width: 450px;
+  margin: 0 auto 20px auto;
+  border-radius: 10px;
+}
+
+.hero-kicker {
+  font-size: 1.5rem;
+  color: #000000;
+  font-weight: 600;
+  margin-bottom: 50px;
+}
+
+.hero h1 {
+  font-size: 2.4rem;
+  margin-bottom: 10px;
+}
+
+.hero-text {
+  max-width: 600px;
+  margin: 0 auto;
+  color: #000000;
+  font-size: 19px;
+} */
+
+/* ------------------------------
+   SECTIONS
+------------------------------ */
+.section {
+  padding: 50px 0;
+}
+
+.section-alt {
+  background: #f0f0f0;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.story {
+  font-size: 1.6rem;
+}
+
+.two-column {
+  display: flex;
+  gap: 40px;
+}
+
+
+
+.coreValues {
+margin-bottom: 24px;
+}
+
+.readMoreBtn {
+margin-top:16px;
+padding: 1rem 2rem;
+}
+
+.readMoreBtn:hover {
+background-color: #00ffff;
+color:#ffffff;
+}
+
+
+.pill-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+}
+
+.pill-list li {
+  background: #ddd;
+  padding: 8px 24px;
+  border-radius: 20px;
+  margin: 5px auto;
+}
+
+
+.container {
+    text-align: center;
+}
+
+.lifeGlimpse {
+    text-align: left;
+    font-size: 2rem;
+}
+
+
+.viewBtn {
+padding: 1rem 2rem;
+ margin-top: 24px;
+ font-size: 2rem;
+
+}
+
+.viewBtn:hover {
+background-color: #00ffff;
+color: #f0f0f0;
+}
+
+
+/* ------------------------------
+   CARDS
+------------------------------ */
+.cards {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  flex: 1;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* ------------------------------
+   FOOTER
+------------------------------ */
+.site-footer {
+  background: #222;
+  color: #fff;
+  padding: 20px 0;
+  text-align: center;
+  font-size: 2rem;
+}
+
+/* ============================================================
+   ⭐ TABLET MEDIA QUERY — max-width: 768px
+============================================================ */
+@media (max-width: 768px) {
+
+  .two-column {
+    flex-direction: column;
+  }
+
+  .cards {
+    flex-direction: column;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+}
+
+/* ============================================================
+   ⭐ LARGE MOBILE MEDIA QUERY — max-width: 576px
+============================================================ */
+@media (max-width: 576px) {
+
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero-image {
+    max-width: 350px;
+  }
+
+  .pill-list {
+    justify-content: center;
+  }
+}
+
+/* ============================================================
+   ⭐ SMALL MOBILE MEDIA QUERY — max-width: 480px
+============================================================ */
+@media (max-width: 480px) {
+
+  .hero h1 {
+    font-size: 1.6rem;
+  }
+
+  .hero-text {
+    font-size: 0.95rem;
+  }
+
+  .card {
+    padding: 15px;
+  }
+}
+
+
+
+/* ------------------------------
+   ABOUT PAGE IMAGE
+------------------------------ */
+.about-image {
+  width: 100%;
+  max-width: 420px;
+  margin: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  margin-bottom: 20px;
+  display: block;
+}
+
+/* ------------------------------
+   ABOUT PAGE LAYOUT
+------------------------------ */
+.two-column {
+  display: flex;
+  text-align: center;
+  gap: 40px;
+}
+
+
+
+.page-hero {
+  text-align: center;
+  padding: 50px 0;
+}
+
+.page-hero h1 {
+  font-size: 2.4rem;
+  margin-bottom: 10px;
+}
+
+.page-hero p {
+  color: #555;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* ============================================================
+   ⭐ TABLET — max-width: 768px
+============================================================ */
+@media (max-width: 768px) {
+
+  .two-column {
+    flex-direction: column;
+    text-align: center;
+  } 
+
+  .about-image {
+    margin: 0 auto 25px auto;
+    max-width: 380px;
+  }
+
+  .page-hero h1 {
+    font-size: 2rem;
+  }
+}
+
+
+
+
+
+
+/* ============================================================
+   ⭐ LARGE MOBILE — max-width: 576px
+============================================================ */
+@media (max-width: 576px) {
+
+  .about-image {
+    max-width: 320px;
+  }
+
+  .page-hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .page-hero p {
+    font-size: 1rem;
+  }
+}
+
+/* ============================================================
+   ⭐ SMALL MOBILE — max-width: 480px
+============================================================ */
+
+@media (max-width: 480px) {
+  .nav-toggle {
+    display: flex;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .about-image {
+    max-width: 280px;
+  }
+
+  .page-hero h1 {
+    font-size: 1.6rem;
+  }
+
+  .two-column {
+    gap: 25px;
+  }
+}
+
+
+
+/* ------------------------------
+   LEGACY PAGE
+------------------------------ */
+.legacy-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.legacy-list li {
+  background: #f4f4f4;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 1.05rem;
+  line-height: 1.5;
+  border-left: 5px solid #444;
+}
+
+/* ------------------------------
+   LEGACY PAGE HEADINGS
+------------------------------ */
+.legacy-title {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+.legacy-subtitle {
+  font-size: 1.2rem;
+  color: #555;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* ============================================================
+   ⭐ TABLET — max-width: 768px
+============================================================ */
+@media (max-width: 768px) {
+
+  .legacy-title {
+    font-size: 2rem;
+  }
+
+  .legacy-list li {
+    font-size: 1rem;
+    padding: 12px;
+  }
+}
+
+/* ============================================================
+   ⭐ LARGE MOBILE — max-width: 576px
+============================================================ */
+@media (max-width: 576px) {
+
+  .legacy-title {
+    font-size: 1.8rem;
+  }
+
+  .legacy-list li {
+    font-size: 0.95rem;
+  }
+}
+
+/* ============================================================
+   ⭐ SMALL MOBILE — max-width: 480px
+============================================================ */
+@media (max-width: 480px) {
+
+  .legacy-title {
+    font-size: 1.6rem;
+  }
+
+  .legacy-list {
+    gap: 10px;
+  }
+
+  .legacy-list li {
+    padding: 10px;
+  }
+}
+
+
+
+/* Timeline Page */
+.timeline-wrapper {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.timeline-block {
+  background: #fff;
+  padding: 20px;
+  margin-bottom: 25px;
+  border-left: 6px solid #2c3e50;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.timeline-block h2 {
+  margin-top: 0;
+  color: #2c3e50;
+}
+
+.timeline-block .years {
+  font-weight: bold;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+
+.timeline-block ul {
+  list-style: none;
+  padding-left: 0;
+  margin-left: 0;
+}
+
+
+
